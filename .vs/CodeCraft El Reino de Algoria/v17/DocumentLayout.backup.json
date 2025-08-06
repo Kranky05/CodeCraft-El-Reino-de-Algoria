@@ -1,0 +1,624 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\nivelFinalController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\nivelFinalController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Seraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Seraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CargaFinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CargaFinal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Coloso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Coloso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\BridgeReto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\BridgeReto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CodePuerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CodePuerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SwitchChallange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SwitchChallange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\DesafiaDragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DesafiaDragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Simon Dice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Simon Dice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Variables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Variables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Checker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Checker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CodeValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CodeValidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\VideoIntroManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\VideoIntroManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\elemental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\elemental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\MenuOpciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\MenuOpciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\PausaControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PausaControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SeraphPC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SeraphPC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\MenuInicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\MenuInicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\MenuInicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\MenuInicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SaludArchimago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SaludArchimago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Tip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Tip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Dropslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Dropslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Draggable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Draggable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Tuto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Tuto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Carga1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Typewriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Typewriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\ButtonImageSwitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ButtonImageSwitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CargaFinal.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CargaFinal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CargaFinal.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CargaFinal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CargaFinal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T19:48:15.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "nivelFinalController.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\nivelFinalController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\nivelFinalController.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\nivelFinalController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\nivelFinalController.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAAArwFABAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T19:50:15.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Simon Dice.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Simon Dice.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Simon Dice.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Simon Dice.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Simon Dice.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAEUAAACpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T23:38:54.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CodeValidator.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CodeValidator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CodeValidator.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CodeValidator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CodeValidator.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T04:15:54.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Checker.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Checker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Checker.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Checker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Checker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T00:12:32.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Variables.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Variables.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Variables.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Variables.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Variables.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T01:34:41.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Coloso.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Coloso.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Coloso.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Coloso.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Coloso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T03:18:50.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BridgeReto.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\BridgeReto.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BridgeReto.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\BridgeReto.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BridgeReto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-08T18:48:41.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DesafiaDragon.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\DesafiaDragon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DesafiaDragon.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\DesafiaDragon.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DesafiaDragon.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAtwH4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T22:33:45.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SwitchChallange.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SwitchChallange.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SwitchChallange.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SwitchChallange.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SwitchChallange.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T20:53:45.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CodePuerta.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CodePuerta.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CodePuerta.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\CodePuerta.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CodePuerta.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAFMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T17:04:56.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VideoIntroManager.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\VideoIntroManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VideoIntroManager.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\VideoIntroManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VideoIntroManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-08T16:14:51.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SeraphPC.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SeraphPC.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SeraphPC.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SeraphPC.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SeraphPC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-01T21:16:18.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "elemental.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\elemental.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\elemental.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\elemental.cs",
+              "RelativeToolTip": "Assets\\Scripts\\elemental.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T20:29:01.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MenuOpciones.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\MenuOpciones.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuOpciones.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\MenuOpciones.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MenuOpciones.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T02:51:45.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PausaControl.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\PausaControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PausaControl.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\PausaControl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PausaControl.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T15:00:05.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Carga8.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga8.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga8.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga8.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga8.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-07T18:43:55.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Carga10.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga10.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga10.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga10.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga10.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T18:50:54.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MenuInicial.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\MenuInicial.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuInicial.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\MenuInicial.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MenuInicial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T01:15:24.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Carga9.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga9.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga9.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga9.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga9.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T21:48:50.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SaludArchimago.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SaludArchimago.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SaludArchimago.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\SaludArchimago.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SaludArchimago.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T19:58:02.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Carga3.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga3.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga3.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga3.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T02:53:52.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Tip.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Tip.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Tip.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Tip.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Tip.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAwBIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T01:10:19.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Carga2.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga2.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T00:25:37.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Carga7.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga7.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga7.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga7.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T22:31:06.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Carga4.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga4.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga4.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga4.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T19:05:07.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Carga6.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga6.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga6.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga6.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T21:31:46.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Dropslot.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Dropslot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Dropslot.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Dropslot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Dropslot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T00:12:08.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Carga5.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga5.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga5.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga5.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga5.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-14T00:20:58.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Draggable.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Draggable.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Draggable.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Draggable.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Draggable.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-13T00:12:01.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Tuto.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Tuto.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Tuto.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Tuto.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Tuto.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAgwAsAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T23:36:58.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Carga1.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Carga1.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Carga1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Carga1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T22:57:28.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Typewriter.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Typewriter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Typewriter.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Typewriter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Typewriter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T04:29:34.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MenuInicial.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\MenuInicial.cs",
+              "RelativeDocumentMoniker": "Assets\\MenuInicial.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\MenuInicial.cs",
+              "RelativeToolTip": "Assets\\MenuInicial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T01:13:23.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ButtonImageSwitcher.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\ButtonImageSwitcher.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ButtonImageSwitcher.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\ButtonImageSwitcher.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ButtonImageSwitcher.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T01:07:08.281Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "be8d7a09-24c3-4337-a61c-d6f776b0faf4",
+        "Display": 0,
+        "X": 972,
+        "Y": 98,
+        "Width": 1160,
+        "Height": 568,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Seraph.cs",
+              "DocumentMoniker": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Seraph.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Seraph.cs",
+              "ToolTip": "C:\\Users\\josel\\Desktop\\Proyecto tesis\\Unity\\CodeCraft El Reino de Algoria\\Assets\\Scripts\\Seraph.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Seraph.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-01T21:16:31.006Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

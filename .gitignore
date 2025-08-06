@@ -1,0 +1,10 @@
+[Ll]ibrary/ 
+[Tt]emp/ 
+[Bb]uild*/ 
+[Pp]ackages/ 
+obj/ 
+.vscode/ 
+*.csproj 
+*.sln 
+*.apk 
+*.log 
